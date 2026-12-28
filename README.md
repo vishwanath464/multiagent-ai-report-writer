@@ -17,6 +17,16 @@ The application runs a 4-agent pipeline orchestrated in Python:
 - **Web Search & Scraping:** Tavily Search API, BeautifulSoup4, Requests
 - **Backend API:** FastAPI, Uvicorn
 - **Frontend UI:** Streamlit
+##screenshots
+<img width="1920" height="1080" alt="Screenshot (1566)" src="https://github.com/user-attachments/assets/c02cc07f-be2c-47df-8b6a-88baeaa2310e" />
+
+
+
+
+
+
+
+
 
 ## Project Structure
 
