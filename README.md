@@ -19,6 +19,14 @@ The application runs a 4-agent pipeline orchestrated in Python:
 - **Frontend UI:** Streamlit
 ##screenshots
 <img width="1920" height="1080" alt="Screenshot (1566)" src="https://github.com/user-attachments/assets/c02cc07f-be2c-47df-8b6a-88baeaa2310e" />
+<img width="1920" height="1080" alt="Screenshot (1561)" src="https://github.com/user-attachments/assets/b9a75a54-36ed-4ed9-a848-468293640c6a" />
+<img width="1920" height="1080" alt="Screenshot (1562)" src="https://github.com/user-attachments/assets/9641be29-e835-40bd-a1d6-d0bcbe9bc7ee" />
+<img width="1920" height="1080" alt="Screenshot (1563)" src="https://github.com/user-attachments/assets/bc6a443f-736b-4553-a915-a6b10c51fcc9" />
+<img width="1920" height="1080" alt="Screenshot (1564)" src="https://github.com/user-attachments/assets/3a898d9a-5781-4bb5-b9b6-cf9032e62d6d" />
+<img width="1920" height="1080" alt="Screenshot (1565)" src="https://github.com/user-attachments/assets/28ced17b-4f7d-493c-b1d3-35fb0625f0c8" />
+
+
+
 
 
 
